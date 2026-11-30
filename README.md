@@ -64,4 +64,4 @@ Publicação: GitHub Pages pela Action `.github/workflows/pages.yml` (raiz do re
 
 ## Licença
 
-MIT. Grátis no arckhe.club, direto na internet.
+MIT. Grátis no linnoff88-dev.github.io/arckhe-builder-ou-engineer, direto na internet.
