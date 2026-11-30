@@ -1,6 +1,6 @@
 # CLAUDE.md — builder-ou-engineer
 
-Guia + plano do INEMA.CLUB para chegar pronto em programas de estágio/residência em IA (perfis AI Builder e AI Engineer), tendo o genAI do iFood como régua. Conteúdo aberto e gratuito.
+Guia + plano do ARCKHé AI para chegar pronto em programas de estágio/residência em IA (perfis AI Builder e AI Engineer), tendo o genAI do iFood como régua. Conteúdo aberto e gratuito.
 
 ## Regras do projeto
 
@@ -8,7 +8,7 @@ Guia + plano do INEMA.CLUB para chegar pronto em programas de estágio/residênc
 - Sem nomes de funcionários ou estagiários e sem crédito a terceiros.
 - Deixar claro em toda superfície: sem ligação com o iFood, não garante vaga.
 - Guia: PT é a fonte; EN/ES são cópias traduzidas pelo tradutor do projeto. Nada técnico no guia; comandos ficam no README.
-- Autor dos commits: `inematds <inematds@gmail.com>`.
+- Autor dos commits: `linnoff88-dev <linnoff88-dev@gmail.com>`.
 
 ## Self-learning
 
