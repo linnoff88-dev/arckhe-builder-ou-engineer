@@ -1,6 +1,6 @@
 # Builder or Engineer: Get Ready for Your Next AI Role
 
-[![Builder or Engineer: Get Ready for Your Next AI Role](guia/assets/banner-en.jpg)](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/en/)
+[![Builder or Engineer: Get Ready for Your Next AI Role](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

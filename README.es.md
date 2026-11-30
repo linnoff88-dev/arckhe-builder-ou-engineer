@@ -1,6 +1,6 @@
 # Builder o Engineer: prepárate para tu próximo puesto en IA
 
-[![Builder o Engineer: prepárate para tu próximo puesto en IA](guia/assets/banner-es.jpg)](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/es/)
+[![Builder o Engineer: prepárate para tu próximo puesto en IA](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
