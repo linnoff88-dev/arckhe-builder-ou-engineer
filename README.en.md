@@ -6,7 +6,7 @@
 
 ## What It Is
 
-Companies that make the most use of AI already distinguish between two entry-level profiles: the **AI Engineer**, who builds models and systems, and the **AI Builder**, who comes from any field and uses AI to solve business problems. iFood pays R$ 5,200 to R$ 7,000 per month to train both profiles through its genAI program, and applications for the 2027 cohort closed on 17/11/2026. The **Builder or Engineer Plan** is a free 12-week plan to get you ready for the next cohort, or any AI role: discover your profile, follow a learning path with free ARCKHé AI courses, complete a project with before-and-after metrics, and practice every stage of the selection process with AI.
+Companies that make the most use of AI already distinguish between two entry-level profiles: the **AI Engineer**, who builds models and systems, and the **AI Builder**, who comes from any field and uses AI to solve business problems. iFood pays R$ 5,200 to R$ 7,000 per month to train both profiles through its genAI program, and applications for the 2027 cohort closed on 17/11/2026. The **Builder or Engineer Plan** is a free 12-week plan to get you ready for the next cohort, or any AI role: discover your profile, follow a learning path with free ARCKHÉ AI courses, complete a project with before-and-after metrics, and practice every stage of the selection process with AI.
 
 It is not affiliated with iFood and does not guarantee a job: it helps you prepare.
 
@@ -64,4 +64,4 @@ Publishing: GitHub Pages via the `.github/workflows/pages.yml` Action (repo root
 
 ## License
 
-MIT. Free on linnoff88-dev.github.io/arckhe-builder-ou-engineer, directly on the internet.
+MIT. Free on https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/arckhe-builder-ou-engineer, directly on the internet.

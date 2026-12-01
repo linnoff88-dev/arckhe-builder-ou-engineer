@@ -6,7 +6,7 @@
 
 ## Qué es
 
-Las empresas que más usan IA ya distinguen dos perfiles de entrada: el **AI Engineer**, que construye modelos y sistemas, y el **AI Builder**, que viene de cualquier área y usa la IA para resolver problemas del negocio. iFood paga de R$ 5.200 a R$ 7.000 al mes para formar a ambos perfiles en el programa genAI, y las inscripciones para la cohorte de 2027 cerraron el 17/11/2026. El **Plan Builder o Engineer** es un plan gratuito de 12 semanas para que llegues preparado a la próxima cohorte o a cualquier puesto de IA: descubre tu perfil, sigue la ruta con cursos gratuitos de ARCKHé AI, haz un proyecto con cifras de antes y después y practica con IA cada etapa del proceso de selección.
+Las empresas que más usan IA ya distinguen dos perfiles de entrada: el **AI Engineer**, que construye modelos y sistemas, y el **AI Builder**, que viene de cualquier área y usa la IA para resolver problemas del negocio. iFood paga de R$ 5.200 a R$ 7.000 al mes para formar a ambos perfiles en el programa genAI, y las inscripciones para la cohorte de 2027 cerraron el 17/11/2026. El **Plan Builder o Engineer** es un plan gratuito de 12 semanas para que llegues preparado a la próxima cohorte o a cualquier puesto de IA: descubre tu perfil, sigue la ruta con cursos gratuitos de ARCKHÉ AI, haz un proyecto con cifras de antes y después y practica con IA cada etapa del proceso de selección.
 
 No tiene relación con iFood ni garantiza un puesto: es preparación.
 
@@ -64,4 +64,4 @@ Publicación: GitHub Pages mediante la Action `.github/workflows/pages.yml` (ra�
 
 ## Licencia
 
-MIT. Gratis en linnoff88-dev.github.io/arckhe-builder-ou-engineer, directamente en internet.
+MIT. Gratis en https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/arckhe-builder-ou-engineer, directamente en internet.

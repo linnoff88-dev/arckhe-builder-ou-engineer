@@ -1,6 +1,6 @@
 # CLAUDE.md — builder-ou-engineer
 
-Guia + plano do ARCKHé AI para chegar pronto em programas de estágio/residência em IA (perfis AI Builder e AI Engineer), tendo o genAI do iFood como régua. Conteúdo aberto e gratuito.
+Guia + plano do ARCKHÉ AI para chegar pronto em programas de estágio/residência em IA (perfis AI Builder e AI Engineer), tendo o genAI do iFood como régua. Conteúdo aberto e gratuito.
 
 ## Regras do projeto
 
