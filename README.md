@@ -44,7 +44,7 @@ Quem faz: 🧠 você (com a IA ao lado) · 🤖 a sua IA (ChatGPT, Claude, Gemin
 
 | # | Passo | Onde | Quem |
 |---|---|---|---|
-| 1 | Descobrir o perfil (Builder ou Engineer) | pedido acima ou [guia#perfis](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/#perfis) | 🤖 + 🧠 |
+| 1 | Descobrir o perfil (Builder ou Engineer) | pedido acima ou [guia#perfis](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/#perfis/) | 🤖 + 🧠 |
 | 2 | Semanas 1–2: usar IA em 3 tarefas e anotar o tempo antes/depois | [PLANO.md](PLANO.md) | 🧠 |
 | 3 | Semanas 3–6: trilha do perfil (cursos grátis) | [PLANO.md](PLANO.md#semana-a-semana) | 🧠 |
 | 4 | Semanas 7–10: projeto-prova + 1 página de portfólio | [PLANO.md](PLANO.md#semana-a-semana) | 🧠 |
@@ -64,4 +64,4 @@ Publicação: GitHub Pages pela Action `.github/workflows/pages.yml` (raiz do re
 
 ## Licença
 
-MIT. Grátis no https://linnoff88-dev.github.io/arckhe-builder-ou-engineer, direto na internet.
+MIT. Grátis no https://linnoff88-dev.github.io/arckhe-builder-ou-engineer,/ direto na internet.

@@ -44,7 +44,7 @@ Who does what: 🧠 you (with AI by your side) · 🤖 your AI (ChatGPT, Claude,
 
 | # | Step | Where | Who |
 |---|---|---|---|
-| 1 | Discover your profile (Builder or Engineer) | prompt above or [guide#perfis](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/en/#perfis) | 🤖 + 🧠 |
+| 1 | Discover your profile (Builder or Engineer) | prompt above or [guide#perfis](https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/guia/en/#perfis/) | 🤖 + 🧠 |
 | 2 | Weeks 1–2: use AI for 3 tasks and record the time before and after | [PLANO.md](PLANO.md) (in Portuguese) | 🧠 |
 | 3 | Weeks 3–6: follow your profile's learning path (free courses) | [PLANO.md](PLANO.md#semana-a-semana) (in Portuguese) | 🧠 |
 | 4 | Weeks 7–10: proof-of-work project + 1-page portfolio | [PLANO.md](PLANO.md#semana-a-semana) (in Portuguese) | 🧠 |
@@ -64,4 +64,4 @@ Publishing: GitHub Pages via the `.github/workflows/pages.yml` Action (repo root
 
 ## License
 
-MIT. Free on https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/arckhe-builder-ou-engineer, directly on the internet.
+MIT. Free on https://linnoff88-dev.github.io/arckhe-builder-ou-engineer/arckhe-builder-ou-engineer,/ directly on the internet.
